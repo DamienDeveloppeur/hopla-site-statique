@@ -1,0 +1,30 @@
+{
+  "name": "caissesuite-site-promotionnel",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.0",
+    "@tailwindcss/oxide": "4.2.2",
+    "@tailwindcss/oxide-win32-x64-msvc": "4.2.2",
+    "@tailwindcss/postcss": "4.2.2",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "eslint": "^9.15.0",
+    "eslint-config-next": "^15.5.0",
+    "postcss": "8.5.15",
+    "tailwindcss": "4.2.2",
+    "typescript": "^5.7.0"
+  }
+}

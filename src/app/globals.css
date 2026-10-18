@@ -1,0 +1,264 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   CAISSEO — DESIGN SYSTEM
+   Extrait du visuel de référence : dégradés pastel (rose → lilas → menthe),
+   verre dépoli, halos lumineux, formes très arrondies, boutons pilule noirs.
+   ========================================================================== */
+
+@theme {
+  /* --- Typographie ------------------------------------------------------ */
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* --- Neutres ---------------------------------------------------------- */
+  --color-canvas: #f4f4f2; /* fond gris chaud du visuel */
+  --color-surface: #ffffff;
+  --color-surface-muted: #fafafa;
+
+  --color-ink-900: #0b0b0d; /* titres */
+  --color-ink-700: #2f2f34;
+  --color-ink-500: #6b6b73; /* texte secondaire */
+  --color-ink-400: #8c8c95;
+  --color-ink-300: #b4b4bc;
+
+  --color-line: rgba(11, 11, 13, 0.07);
+  --color-line-strong: rgba(11, 11, 13, 0.12);
+
+  /* --- Accents pastel (pastilles, halos, tuiles) ------------------------ */
+  --color-blush-50: #fdf2f7;
+  --color-blush-100: #fbe4f0;
+  --color-blush-200: #f7cee3;
+  --color-blush-300: #f0b0d3;
+  --color-blush-400: #e58cbe;
+
+  --color-lilac-50: #f7f2fd;
+  --color-lilac-100: #efe4fa;
+  --color-lilac-200: #e0cdf6;
+  --color-lilac-300: #c9a9ee;
+  --color-lilac-400: #ab7fe4;
+
+  --color-mint-50: #eefaf7;
+  --color-mint-100: #d9f3ee;
+  --color-mint-200: #b6e8e0;
+  --color-mint-300: #89d8cd;
+  --color-mint-400: #5cc2b5;
+
+  --color-sky-soft-50: #eef5fd;
+  --color-sky-soft-100: #dbeafb;
+  --color-sky-soft-200: #bcd8f6;
+  --color-sky-soft-300: #92bdee;
+
+  --color-sand-50: #fdf7ee;
+  --color-sand-100: #fbefdc;
+  --color-sand-200: #f6dfbb;
+  --color-sand-300: #edc78d;
+
+  /* --- Rayons (formes douces, très arrondies) --------------------------- */
+  --radius-pill: 999px;
+  --radius-tile: 1.5rem; /* 24px */
+  --radius-card: 2rem; /* 32px */
+  --radius-shell: 2.75rem; /* 44px */
+  --radius-frame: 3.25rem; /* 52px */
+
+  /* --- Ombres douces ---------------------------------------------------- */
+  --shadow-soft: 0 1px 2px rgba(11, 11, 13, 0.04), 0 8px 24px -12px rgba(11, 11, 13, 0.12);
+  --shadow-card: 0 2px 4px rgba(11, 11, 13, 0.03), 0 24px 48px -24px rgba(11, 11, 13, 0.16);
+  --shadow-lift: 0 4px 8px rgba(11, 11, 13, 0.04), 0 40px 80px -32px rgba(11, 11, 13, 0.22);
+  --shadow-pill: 0 12px 32px -12px rgba(11, 11, 13, 0.45);
+
+  /* --- Animations ------------------------------------------------------- */
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 11s ease-in-out infinite;
+  --animate-drift: drift 16s ease-in-out infinite;
+  --animate-pulse-ring: pulse-ring 3.4s ease-out infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(2%, -3%, 0) scale(1.06);
+  }
+  66% {
+    transform: translate3d(-2%, 2%, 0) scale(0.97);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================================================
+   BASE
+   ========================================================================== */
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink-900);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+    font-variant-ligatures: contextual;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.032em;
+    font-weight: 800;
+    color: var(--color-ink-900);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--color-lilac-200);
+    color: var(--color-ink-900);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-lilac-400);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* ============================================================================
+   UTILITAIRES MAISON
+   ========================================================================== */
+
+@utility text-gradient-brand {
+  background-image: linear-gradient(
+    100deg,
+    var(--color-blush-400) 0%,
+    var(--color-lilac-400) 45%,
+    var(--color-mint-400) 100%
+  );
+  background-clip: text;
+  color: transparent;
+}
+
+/* Verre dépoli : la brique de base des cartes du visuel */
+@utility glass {
+  background-color: color-mix(in srgb, white 72%, transparent);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border: 1px solid color-mix(in srgb, white 60%, transparent);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.75),
+    var(--shadow-card);
+}
+
+@utility glass-strong {
+  background-color: color-mix(in srgb, white 88%, transparent);
+  backdrop-filter: blur(28px) saturate(160%);
+  -webkit-backdrop-filter: blur(28px) saturate(160%);
+  border: 1px solid color-mix(in srgb, white 70%, transparent);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.9),
+    var(--shadow-lift);
+}
+
+/* Grain subtil pour éviter les dégradés « plats » */
+@utility grain {
+  position: relative;
+}
+
+@utility grain-layer {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.42'/%3E%3C/svg%3E");
+  opacity: 0.035;
+  mix-blend-mode: multiply;
+}
+
+@utility mask-fade-x {
+  mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+}
+
+@utility mask-fade-b {
+  mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+}
+
+/* Révélation au scroll (pilotée par <Reveal />) */
+@utility reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@utility reveal-in {
+  opacity: 1;
+  transform: translateY(0);
+}
