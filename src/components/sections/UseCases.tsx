@@ -15,7 +15,7 @@ const cases = [
   {
     emoji: "🍸",
     title: "Bar",
-    description: "Programmez vos happy hours et changez de gamme de prix selon l'heure.",
+    description: "Encaissez vite au comptoir et gardez une addition par tabl�e, m�me debout.",
     tone: "bg-lilac-50",
     badge: "bg-lilac-100 text-lilac-400",
   },
@@ -77,7 +77,7 @@ export function UseCases() {
         {cases.map((item, i) => (
           <Reveal key={item.title} delay={i * 55}>
             <a
-              href="/etablissements"
+              href="/fonctionnalites"
               className={cn(
                 "group flex h-full flex-col rounded-card border border-line p-5",
                 "shadow-soft transition-all duration-500 ease-out hover:-translate-y-1.5 hover:shadow-lift",

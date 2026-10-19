@@ -1,5 +1,4 @@
-import { SiteHeader } from "@/components/layout/SiteHeader";
-import { SiteFooter } from "@/components/layout/SiteFooter";
+import type { Metadata } from "next";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { LogoMarquee } from "@/components/sections/LogoMarquee";
 import { ProductShowcase } from "@/components/sections/ProductShowcase";
@@ -13,27 +12,25 @@ import { QuoteBuilder } from "@/components/sections/QuoteBuilder";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { FinalCta } from "@/components/sections/FinalCta";
 
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
 export default function HomePage() {
   return (
     <>
-      <SiteHeader />
-
-      <main id="contenu">
-        <HeroSection />
-        <LogoMarquee />
-        <ProductShowcase />
-        <ModulesShowcase />
-        <FeatureGrid />
-        <PaymentShowcase />
-        <ReportingShowcase />
-        <UseCases />
-        <Testimonials />
-        <QuoteBuilder />
-        <FaqSection />
-        <FinalCta />
-      </main>
-
-      <SiteFooter />
+      <HeroSection />
+      <LogoMarquee />
+      <ProductShowcase />
+      <ModulesShowcase />
+      <FeatureGrid />
+      <PaymentShowcase />
+      <ReportingShowcase />
+      <UseCases />
+      <Testimonials />
+      <QuoteBuilder />
+      <FaqSection />
+      <FinalCta />
     </>
   );
 }

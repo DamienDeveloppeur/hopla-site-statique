@@ -1,18 +1,31 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
+import { SiteHeader } from "@/components/layout/SiteHeader";
+import { SiteFooter } from "@/components/layout/SiteFooter";
 
-const inter = Inter({
-  subsets: ["latin"],
+/**
+ * Polices auto-hébergées (fichiers variables, sous-ensemble latin).
+ * `next/font/google` téléchargeait les polices à chaque build : une coupure ou une
+ * limitation du CDN Google faisait échouer `npm run build` avec un
+ * `TypeError: Cannot read properties of null (reading '1')` dans le loader.
+ * Les fichiers sont versionnés dans `src/fonts/` (≈74 Ko au total), donc le build
+ * est reproductible hors ligne et sans requête tierce.
+ */
+const inter = localFont({
+  src: "../fonts/inter-latin.woff2",
   variable: "--font-inter",
+  weight: "100 900",
   display: "swap",
+  fallback: ["system-ui", "Segoe UI", "Roboto", "sans-serif"],
 });
 
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
+const jakarta = localFont({
+  src: "../fonts/plus-jakarta-sans-latin.woff2",
   variable: "--font-jakarta",
-  weight: ["500", "600", "700", "800"],
+  weight: "200 800",
   display: "swap",
+  fallback: ["system-ui", "Segoe UI", "Roboto", "sans-serif"],
 });
 
 export const metadata: Metadata = {
@@ -60,7 +73,15 @@ export default function RootLayout({
           className="pointer-events-none fixed inset-0 -z-50 bg-[radial-gradient(120%_80%_at_50%_-10%,#fdf2f7_0%,transparent_55%),radial-gradient(90%_60%_at_100%_10%,#f7f2fd_0%,transparent_50%),radial-gradient(90%_70%_at_0%_20%,#eefaf7_0%,transparent_50%)]"
         />
         <div aria-hidden className="grain-layer pointer-events-none fixed inset-0 -z-40" />
-        {children}
+        <a
+          href="#contenu"
+          className="sr-only rounded-pill bg-ink-900 px-4 py-2 text-sm font-semibold text-white focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100]"
+        >
+          Aller au contenu
+        </a>
+        <SiteHeader />
+        <main id="contenu">{children}</main>
+        <SiteFooter />
       </body>
     </html>
   );

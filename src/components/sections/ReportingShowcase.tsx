@@ -107,7 +107,7 @@ export function ReportingShowcase() {
           </Reveal>
 
           <Reveal delay={200} className="mt-10">
-            <Button href="/reporting" size="lg" variant="light" withChip>
+            <Button href="/bilan" size="lg" variant="light" withChip>
               Je découvre le reporting
             </Button>
           </Reveal>

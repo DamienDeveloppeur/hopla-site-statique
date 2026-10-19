@@ -38,7 +38,7 @@ const screens = [
     tag: "Encaissement",
     gradient: gradients.mint,
     tone: "mint" as const,
-    body: "Carte, espèces, titres restaurant ou paiement à table : Caisséo s'adapte à chaque situation et à chaque configuration de salle.",
+    body: "Carte ou espèces, remise globale en euros ou en pourcentage, unités offertes : Caisséo s'adapte à chaque situation et garde une trace de chaque ajustement.",
   },
 ];
 

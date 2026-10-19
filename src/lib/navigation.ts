@@ -10,41 +10,45 @@ export type NavItem = NavLink & {
   children?: NavLink[];
 };
 
-/** Arborescence de navigation principale (reprise de la structure de référence). */
+/**
+ * Navigation principale, calquée sur le menu réel de l'application
+ * (Caisse, Service à table, Administration, Stocks, Bilan & Export,
+ * Statistiques, Conformité art. 88 CGI, Paiement, Terminal SumUp).
+ */
 export const mainNav: NavItem[] = [
   {
     label: "La caisse",
     href: "/la-caisse",
     children: [
       {
-        label: "La caisse enregistreuse",
+        label: "L'écran de caisse",
         href: "/la-caisse",
-        description: "Prise de commande et encaissement sur iPad",
+        description: "Grille produits, favoris, panier, encaissement",
       },
       {
-        label: "Paiement à table",
-        href: "/paiement-a-table",
-        description: "Encaissez directement auprés du client",
+        label: "Service à table",
+        href: "/service-a-table",
+        description: "Une addition par table, le comptoir à côté",
       },
       {
-        label: "Click & Collect",
-        href: "/click-and-collect",
-        description: "Vos plats à emporter, sans attente",
+        label: "Catalogue & menus",
+        href: "/catalogue",
+        description: "Produits, catégories, menus composés, événements",
       },
       {
-        label: "Réservation en ligne",
-        href: "/reservation",
-        description: "Remplissez votre salle depuis votre site",
+        label: "Stocks",
+        href: "/fonctionnalites/stocks",
+        description: "Ingrédients, recettes et seuils d'alerte",
       },
       {
-        label: "Menu digital",
-        href: "/menu-digital",
-        description: "Une carte toujours à jour, en QR code",
+        label: "Fonctionne hors ligne",
+        href: "/fonctionnalites/hors-ligne",
+        description: "La caisse continue, la synchro reprend après",
       },
       {
-        label: "Le Reporting",
-        href: "/reporting",
-        description: "Pilotez votre activité en temps réel",
+        label: "Le bilan",
+        href: "/bilan",
+        description: "Bilan, exports CSV, statistiques",
       },
     ],
   },
@@ -53,50 +57,40 @@ export const mainNav: NavItem[] = [
     href: "/paiement",
     children: [
       {
-        label: "Caisséo Pay+",
+        label: "Encaissement",
         href: "/paiement",
-        description: "Le terminal connecté à votre caisse",
+        description: "Carte, espèces, remises, unités offertes",
       },
       {
-        label: "Nos TPE",
-        href: "/nos-tpe",
-        description: "Filaire ou sans fil, sans engagement",
-      },
-      {
-        label: "Tap to Pay sur iPhone",
-        href: "/tap-to-pay",
-        description: "Encaissez avec un simple iPhone",
-      },
-      {
-        label: "Avance de trésorerie",
-        href: "/avance-de-tresorerie",
-        description: "La trésorerie disponible sous 48 h",
+        label: "Terminal SumUp",
+        href: "/terminal-sumup",
+        description: "SumUp Solo Lite en Bluetooth",
       },
     ],
   },
   {
-    label: "Fonctionnalités",
-    href: "/fonctionnalites",
+    label: "Conformité",
+    href: "/conformite",
     children: [
       {
-        label: "Toutes les fonctionnalités",
-        href: "/fonctionnalites",
-        description: "Le tour complet du logiciel",
+        label: "Art. 88 CGI",
+        href: "/conformite",
+        description: "Scellement SHA-256, inaltérabilité, archives",
       },
       {
-        label: "Stocks & inventaire",
-        href: "/fonctionnalites/stocks",
-        description: "Ne plus jamais vendre un plat épuisé",
+        label: "Clôtures (Z)",
+        href: "/conformite/clotures",
+        description: "Z jour, mois et exercice, total perpétuel",
       },
       {
-        label: "Comptabilité & TVA",
-        href: "/fonctionnalites/comptabilite",
-        description: "Export comptable et conformité",
+        label: "Avoirs & annulations",
+        href: "/conformite/avoirs",
+        description: "Corriger une vente sans la modifier",
       },
       {
-        label: "Sans internet",
-        href: "/fonctionnalites/hors-ligne",
-        description: "Un réseau interne, toujours disponible",
+        label: "Contrôle fiscal",
+        href: "/conformite#controle-fiscal",
+        description: "Le journal que l'administration consulte",
       },
     ],
   },
@@ -108,3 +102,21 @@ export const mobileActions = {
   demo: { label: "Obtenir une démo", href: site.demoHref },
   login: { label: "Me connecter", href: site.loginHref },
 };
+
+export const footerProductLinks: NavLink[] = [
+  { label: "L'écran de caisse", href: "/la-caisse" },
+  { label: "Service à table", href: "/service-a-table" },
+  { label: "Catalogue & menus", href: "/catalogue" },
+  { label: "Stocks", href: "/fonctionnalites/stocks" },
+  { label: "Le bilan", href: "/bilan" },
+  { label: "Toutes les fonctionnalités", href: "/fonctionnalites" },
+];
+
+export const footerComplianceLinks: NavLink[] = [
+  { label: "Art. 88 CGI", href: "/conformite" },
+  { label: "Clôtures (Z)", href: "/conformite/clotures" },
+  { label: "Avoirs & annulations", href: "/conformite/avoirs" },
+  { label: "Terminal SumUp", href: "/terminal-sumup" },
+  { label: "Hors ligne & synchro", href: "/fonctionnalites/hors-ligne" },
+  { label: "Tarifs", href: "/tarifs" },
+];

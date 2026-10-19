@@ -6,7 +6,8 @@ import { AnnouncementPill } from "@/components/primitives/Logo";
 import { GlowBlob, LightSeam } from "@/components/primitives/Decor";
 import { Reveal } from "@/components/primitives/Reveal";
 import { FloatingTag, NotificationCard } from "@/components/mockups/parts";
-import { PaymentSuccess, ProductGrid, TrustStrip } from "@/components/mockups/ui";
+import { PaymentSuccess, TrustStrip } from "@/components/mockups/ui";
+import { DeviceShot } from "@/components/mockups/DeviceShot";
 import { Check, Card, Clock, Shield, Sparkle, Star } from "@/components/primitives/icons";
 
 const heroProducts = [
@@ -114,82 +115,24 @@ export function HeroSection() {
                   icon={<Sparkle className="size-3" />}
                 />
                 <FloatingTag
-                  label="Conforme NF525"
+                  label="Ventes scellées SHA-256"
                   rotate={5}
                   delay={900}
                   className="absolute top-32 right-8 sm:right-20"
                   icon={<Check className="size-3" />}
                 />
-                <FloatingTag
-                  label="Sans contact"
-                  rotate={-4}
-                  delay={1500}
-                  className="absolute bottom-12 right-24 hidden sm:block"
-                  icon={<Card className="size-3" />}
-                />
+
               </div>
 
-              {/* Corps de l'écran */}
-              <div className="grid gap-5 p-5 sm:p-7 lg:grid-cols-[1.55fr_1fr]">
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between gap-3">
-                    <Pill tone="lilac" icon={<Sparkle className="size-3" />}>
-                      Prise de commande
-                    </Pill>
-                    <span className="text-[0.75rem] font-medium text-ink-400">
-                      Service du soir · Salle
-                    </span>
-                  </div>
-                  <ProductGrid products={heroProducts} />
-                  <div className="flex flex-wrap gap-2">
-                    {["Entrées", "Plats", "Desserts", "Boissons", "Menus"].map((cat, i) => (
-                      <span
-                        key={cat}
-                        className={
-                          i === 1
-                            ? "rounded-pill bg-ink-900 px-3.5 py-1.5 text-[0.75rem] font-semibold text-white"
-                            : "rounded-pill bg-ink-900/5 px-3.5 py-1.5 text-[0.75rem] font-semibold text-ink-500"
-                        }
-                      >
-                        {cat}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="space-y-3 lg:border-l lg:border-line lg:pl-5">
-                  <div className="flex items-center justify-between">
-                    <p className="font-display text-[0.9375rem] font-bold text-ink-900">Table 12</p>
-                    <span className="rounded-pill bg-mint-50 px-2.5 py-1 text-[0.6875rem] font-bold text-mint-400 ring-1 ring-mint-200/70 ring-inset">
-                      En cours
-                    </span>
-                  </div>
-                  <ul className="space-y-2 text-[0.8125rem]">
-                    {[
-                      { n: "2× Burger maison", p: "29,00 €" },
-                      { n: "1× Pizza Reine", p: "13,00 €" },
-                      { n: "3× Verre de vin", p: "21,00 €" },
-                    ].map((line) => (
-                      <li key={line.n} className="flex items-center justify-between gap-3">
-                        <span className="truncate text-ink-500">{line.n}</span>
-                        <span className="font-semibold tabular-nums text-ink-900">{line.p}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <div className="flex items-end justify-between border-t border-line pt-3">
-                    <span className="text-[0.8125rem] font-semibold text-ink-900">Total</span>
-                    <span className="font-display text-2xl font-extrabold tabular-nums text-ink-900">
-                      63,00 €
-                    </span>
-                  </div>
-                  <Button size="md" className="w-full" variant="dark">
-                    Encaisser
-                  </Button>
+                            {/* Capture réelle de l'application (kit publicitaire, maquettes fidèles) */}
+              <div className="relative px-3 pb-3 sm:px-5 sm:pb-5">
+                <div className="-mt-8 sm:-mt-10 lg:-mt-12">
+                  <DeviceShot name="tablette" sized="full" priority />
                 </div>
               </div>
             </div>
 
-            {/* Halo doux derrière le cadre : détache le visuel du fond */}
+            ' {/* Halo doux derrière le cadre : détache le visuel du fond */}
             <div
               aria-hidden
               className="pointer-events-none absolute -inset-x-10 -bottom-10 top-10 -z-10 rounded-[4rem] bg-white/45 blur-3xl"
@@ -219,7 +162,7 @@ export function HeroSection() {
               <NotificationCard
                 initials="CB"
                 name="Carte bancaire"
-                message="Pourboire ajouté : 2,00 €"
+                message="Paiement accepté · CB"
                 avatarClass="from-lilac-300 to-blush-300"
               />
             </div>

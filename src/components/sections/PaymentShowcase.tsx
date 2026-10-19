@@ -78,7 +78,7 @@ function PaymentTerminal() {
         icon={<Check className="size-3" />}
       />
       <FloatingTag
-        label="+2,00 € de pourboire"
+        label="Paiement accepté"
         rotate={7}
         delay={800}
         className="absolute -right-8 bottom-24 hidden sm:inline-flex"

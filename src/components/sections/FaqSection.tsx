@@ -11,28 +11,28 @@ import { site } from "@/lib/design";
 
 const faqs = [
   {
-    q: "Combien de temps faut-il pour installer Caisséo ?",
-    a: "Le matériel est pré-configuré avant l'expédition : votre carte, vos prix et vos utilisateurs sont déjà en place. La mise en service sur site prend en général moins d'une heure, et la formation de vos équipes trente minutes.",
+    q: "Combien de temps faut-il pour démarrer ?",
+    a: "Votre carte et vos prix peuvent être saisis avant la mise en service : le premier service se fait sur une caisse déjà prête. L'équipe est autonome en une trentaine de minutes, le temps de comprendre la grille produits, le panier et les deux boutons de paiement.",
   },
   {
     q: "La caisse fonctionne-t-elle vraiment sans internet ?",
-    a: "Oui. Caisséo s'appuie sur un routeur indépendant qui diffuse un réseau interne : la prise de commande et l'encaissement continuent de fonctionner normalement, puis les données se synchronisent dès le retour de la connexion.",
+    a: "Oui, et c'est le mode de fonctionnement normal. Les ventes sont enregistrées en local sur l'appareil et partent vers le serveur dès que le réseau revient — toutes les deux minutes, au retour de la connexion ou au retour au premier plan. Aucune opération n'est perdue.",
   },
   {
     q: "Le logiciel est-il conforme à la réglementation ?",
-    a: "Caisséo est certifié conforme aux obligations anti-fraude à la TVA applicables aux logiciels de caisse. L'attestation d'éditeur et les journaux d'événements sont fournis pour vos contrôles.",
+    a: "CashPad est conçu pour répondre aux exigences de l'article 88 CGI applicables aux logiciels de caisse : ventes, avoirs et clôtures scellés en SHA-256 dans une chaîne continue, journal des événements, archives signées et export exhaustif. Nous ne revendiquons pas de certification NF525 : nous vous fournissons les preuves techniques vérifiables et l'accompagnement pour vos contrôles.",
   },
   {
-    q: "Puis-je gérer plusieurs établissements ?",
-    a: "Oui. Le paramétrage multi-établissement permet de gérer plusieurs adresses, d'ajouter ou de retirer des appareils selon les besoins, et de consulter les statistiques de chaque point de vente depuis une seule interface.",
+    q: "Peut-on corriger une vente déjà encaissée ?",
+    a: "Une vente validée ne se modifie ni ne se supprime. On émet un avoir de montant inverse — la contre-passation — avec un motif obligatoire, relié à la vente d'origine. Un avoir ne peut pas lui-même être annulé, et un seul avoir est autorisé par vente.",
   },
   {
     q: "Quels modes de paiement sont acceptés ?",
-    a: "Carte bancaire sans contact, puce ou bande magnétique, espèces, titres restaurant dématérialisés et paiement à table. Caisséo Pay+ accepte toutes les cartes et se connecte directement à votre caisse, sans double saisie.",
+    a: "Deux modes, volontairement : la carte bancaire, envoyée au terminal SumUp Solo Lite relié au compte, et les espèces, avec pavé numérique, montants rapides et calcul du rendu de monnaie. Les montants encaissés par mode sont consolidés dans les clôtures et le bilan.",
   },
   {
     q: "Y a-t-il un engagement de durée ?",
-    a: "Non. Nos offres sont sans engagement de durée : vous restez parce que la solution vous convient, pas parce qu'un contrat vous retient. La résiliation se fait en quelques clics.",
+    a: "Non. L'abonnement est sans engagement au-delà de la période souscrite, et la résiliation comme les moyens de paiement se gèrent depuis l'espace d'abonnement sécurisé par Stripe.",
   },
 ];
 

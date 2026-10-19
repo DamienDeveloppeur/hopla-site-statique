@@ -54,6 +54,24 @@
   --color-sand-200: #f6dfbb;
   --color-sand-300: #edc78d;
 
+  /* --- Palette de l'application (POS) -----------------------------------
+     Valeurs exactes de `constants/colors.ts` et `lib/pos/themes.ts` du
+     produit front-cash-register. Ces tokens servent UNIQUEMENT aux maquettes
+     d'interface de l'app (composants/mockups/app-ui.tsx) : le site garde sa
+     propre palette pastel. */
+  --color-pos-sable: #ede7da; /* fond général des écrans */
+  --color-pos-creme: #f9f3e8; /* fond des cartes */
+  --color-pos-ivoire: #f8f4ee; /* texte sur fonds sombres */
+  --color-pos-vert: #1e3d2a; /* vert bistro — couleur principale */
+  --color-pos-vert-clair: #2f5a40;
+  --color-pos-terracotta: #c27050; /* accent, prix */
+  --color-pos-encre: #262218; /* texte principal */
+  --color-pos-sable-clair: #e6dfcf;
+  --color-pos-brun: #6b5f52; /* texte secondaire */
+  --color-pos-bordure: #d5cebd;
+  --color-pos-rouge: #c23030;
+  --color-pos-succes: #27ae60;
+
   /* --- Rayons (formes douces, très arrondies) --------------------------- */
   --radius-pill: 999px;
   --radius-tile: 1.5rem; /* 24px */
