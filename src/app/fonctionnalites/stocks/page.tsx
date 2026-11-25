@@ -78,7 +78,7 @@ export default function StocksPage() {
                 { name: "Sauce moutarde", qty: "1", reste: "reste 6 u", checked: true },
               ].map((ing) => (
                 <div key={ing.name} className="flex items-center gap-2.5 rounded-tile border border-line bg-surface-muted px-3 py-2.5">
-                  <span className="grid size-4 place-items-center rounded bg-ink-900 text-white">
+                  <span className="grid size-4 place-items-center rounded bg-vert text-white">
                     <Check className="size-2.5" />
                   </span>
                   <span className="flex-1 text-[0.8125rem] font-semibold text-ink-900">{ing.name}</span>

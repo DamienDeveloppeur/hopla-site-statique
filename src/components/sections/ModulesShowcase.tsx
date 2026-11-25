@@ -22,7 +22,7 @@ const screens = [
     tag: "Prise de commande",
     gradient: gradients.blush,
     tone: "blush" as const,
-    body: "Caisséo structure chaque service pour que la prise de commande aille droit au but — sans erreur, sans aller-retour en cuisine.",
+    body: "Hopla-pad structure chaque service pour que la prise de commande aille droit au but — sans erreur, sans aller-retour en cuisine.",
   },
   {
     id: "cuisine",
@@ -38,7 +38,7 @@ const screens = [
     tag: "Encaissement",
     gradient: gradients.mint,
     tone: "mint" as const,
-    body: "Carte ou espèces, remise globale en euros ou en pourcentage, unités offertes : Caisséo s'adapte à chaque situation et garde une trace de chaque ajustement.",
+    body: "Carte ou espèces, remise globale en euros ou en pourcentage, unités offertes : Hopla-pad s'adapte à chaque situation et garde une trace de chaque ajustement.",
   },
 ];
 
@@ -116,7 +116,7 @@ function ScreenBody({ index }: { index: number }) {
           meta={
             <span className="inline-flex items-center gap-1 text-[0.625rem] font-semibold text-lilac-400">
               <Sparkle className="size-3" />
-              Caisséo imprime le ticket…
+              Hopla-pad imprime le ticket…
             </span>
           }
           avatarClass="from-lilac-300 to-blush-300"
@@ -161,7 +161,7 @@ export function ModulesShowcase() {
       <SectionHeading
         eyebrow="Trois modules, une seule caisse"
         title="Chaque écran a une seule mission."
-        description="Prise de commande, communication cuisine, encaissement : Caisséo découpe le service en écrans clairs pour que personne ne se perde."
+        description="Prise de commande, communication cuisine, encaissement : Hopla-pad découpe le service en écrans clairs pour que personne ne se perde."
         size="lg"
       />
 
@@ -284,13 +284,13 @@ function ScreenCard({
         </p>
 
         {/* Bouton signature : pilule sombre + pastille dégradée */}
-        <span className="mt-7 inline-flex w-full items-center gap-3 rounded-pill bg-[linear-gradient(100deg,#f7cee3_0%,#e0cdf6_46%,#bcd8f6_100%)] p-1.5">
-          <span className="inline-flex h-11 flex-1 items-center justify-center rounded-pill bg-ink-900 text-[0.8125rem] font-semibold text-white">
+        <span className="mt-7 inline-flex w-full items-center gap-3 rounded-pill bg-[linear-gradient(100deg,#e8bfa9_0%,#d9e5dc_46%,#e6dfcf_100%)] p-1.5">
+          <span className="inline-flex h-11 flex-1 items-center justify-center rounded-pill bg-vert text-[0.8125rem] font-semibold text-white">
             {index === 2 ? "Commencer" : "Continuer"}
           </span>
           <span
             aria-hidden
-            className="mr-0.5 grid size-8 place-items-center rounded-pill border border-white/25 bg-ink-900 text-white"
+            className="mr-0.5 grid size-8 place-items-center rounded-pill border border-white/25 bg-vert text-white"
           >
             <ChevronsRight className="size-4" />
           </span>

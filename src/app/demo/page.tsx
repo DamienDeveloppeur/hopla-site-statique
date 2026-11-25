@@ -151,7 +151,7 @@ export default function DemoPage() {
 
       <section className="pb-24">
         <div className="mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-10">
-          <div className="rounded-shell bg-[linear-gradient(140deg,#fbe4f0_0%,#e0cdf6_45%,#b6e8e0_100%)] px-8 py-12 text-center sm:px-12">
+          <div className="rounded-shell bg-[linear-gradient(140deg,#f3ddd1_0%,#d9e5dc_45%,#b3cbb9_100%)] px-8 py-12 text-center sm:px-12">
             <h2 className="font-display mx-auto max-w-[26ch] text-[1.75rem] leading-tight font-extrabold text-ink-900 sm:text-[2.25rem]">
               Vous avez déjà une caisse ? On vous montre la migration.
             </h2>

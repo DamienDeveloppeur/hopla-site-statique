@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { DeviceShot } from "@/components/mockups/DeviceShot";
-import { Box, Card, Chart, Clock, Download, Grid, Layers, Lock, Receipt, Refresh, Search, Store, Users, Wifi } from "@/components/primitives/icons";
+import { Box, Card, Star, Tag, Phone, Chart, Clock, Download, Grid, Layers, Lock, Receipt, Refresh, Search, Store, Users, Wifi } from "@/components/primitives/icons";
 
 export const metadata: Metadata = {
   title: "Toutes les fonctionnalités",
@@ -58,7 +58,7 @@ export default function FonctionnalitesPage() {
       }}
       cards={{
         eyebrow: "Le tour complet",
-        title: "Douze domaines, un seul logiciel.",
+        title: "Seize domaines, un seul logiciel.",
         description: "Chaque carte correspond à un écran ou un module réel de l'application.",
         columns: 4,
         items: [
@@ -145,6 +145,34 @@ export default function FonctionnalitesPage() {
             title: "Avoirs",
             description: "Contre-passation avec motif obligatoire, un seul avoir par vente.",
             meta: "Traçable",
+          },
+          {
+            icon: <Phone className="size-5" />,
+            tone: "blush",
+            title: "Hopla",
+            description: "Commande et paiement par QR code, un QR par comptoir ou par table.",
+            meta: "Sans application",
+          },
+          {
+            icon: <Star className="size-5" />,
+            tone: "lilac",
+            title: "Carte de fidélité",
+            description: "Points ou tampons, récompenses, statuts, boosters, parrainage.",
+            meta: "Incluse",
+          },
+          {
+            icon: <Tag className="size-5" />,
+            tone: "sand",
+            title: "Marketing client",
+            description: "Campagnes SMS et e-mail, relances automatiques, avis Google, fiche client.",
+            meta: "Consentement géré",
+          },
+          {
+            icon: <Chart className="size-5" />,
+            tone: "mint",
+            title: "Études clients",
+            description: "Segments, carte de chaleur, cohortes de rétention, produits associés.",
+            meta: "8 familles",
           },
         ],
       }}

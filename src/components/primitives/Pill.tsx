@@ -33,7 +33,7 @@ export function Pill({
   const look = {
     soft: cn("ring-1 ring-inset", t.pill),
     glass: "glass text-ink-700",
-    solid: "bg-ink-900 text-white",
+    solid: "bg-vert text-white",
     outline: "border border-line-strong bg-white/60 text-ink-700 backdrop-blur-sm",
   }[variant];
 

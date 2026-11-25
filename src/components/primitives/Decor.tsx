@@ -53,8 +53,8 @@ export function Cloud({
       <svg viewBox="0 0 320 120" className="w-full" role="presentation">
         <defs>
           <linearGradient id={`cloud-${variant}`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#ffffff" stopOpacity="0.98" />
-            <stop offset="100%" stopColor="#ffffff" stopOpacity="0.82" />
+            <stop offset="0%" stopColor="#f9f3e8" stopOpacity="0.98" />
+            <stop offset="100%" stopColor="#f9f3e8" stopOpacity="0.82" />
           </linearGradient>
         </defs>
         <path

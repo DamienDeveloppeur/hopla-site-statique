@@ -15,7 +15,7 @@ import { Card, Check, Clock, Grid, Receipt, Sparkle, Star, Users, Wifi } from "@
 export const metadata: Metadata = {
   title: "L'écran de caisse",
   description:
-    "La grille produits, les meilleures ventes, le panier, les remises et l'encaissement CB ou espèces : l'écran de caisse Caisséo, pensé pour le coup de feu.",
+    "La grille produits, les meilleures ventes, le panier, les remises et l'encaissement CB ou espèces : l'écran de caisse Hopla-pad, pensé pour le coup de feu.",
 };
 
 const capabilities: ValueCard[] = [
@@ -263,7 +263,7 @@ export default function LaCaissePage() {
       <FaqBlock
         eyebrow="Écran de caisse"
         title="Les questions qu'on nous pose au comptoir."
-        description="Ce que les restaurateurs demandent avant de lancer leur premier service sur Caisséo."
+        description="Ce que les restaurateurs demandent avant de lancer leur premier service sur Hopla-pad."
         items={faq}
       />
 

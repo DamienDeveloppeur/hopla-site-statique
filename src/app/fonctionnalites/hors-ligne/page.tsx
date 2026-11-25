@@ -23,7 +23,7 @@ export default function HorsLignePage() {
           <div className="rounded-shell bg-white p-4 shadow-lift ring-1 ring-line">
             <AppScreen title="Mon Bistro" subtitle="Caisse · état de la connexion" status="local" tab="Caisse">
               <div className="flex items-center gap-2 rounded-[0.75rem] border border-[#C27050]/40 bg-[#C27050]/10 px-3 py-2.5">
-                <span className="size-2 rounded-full bg-[#e74c3c]" />
+                <span className="size-2 rounded-full bg-[#c23030]" />
                 <p className="flex-1 text-[0.6875rem] font-bold text-[#262218]">
                   Mode local · 7 ventes en file
                 </p>

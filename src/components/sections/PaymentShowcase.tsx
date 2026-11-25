@@ -23,7 +23,7 @@ function PaymentTerminal() {
           className="pointer-events-none absolute inset-x-10 top-0 h-px bg-white/25"
         />
         {/* écran */}
-        <div className="relative overflow-hidden rounded-[1.5rem] bg-[linear-gradient(150deg,#f7f2fd_0%,#e0cdf6_55%,#b6e8e0_100%)] p-4">
+        <div className="relative overflow-hidden rounded-[1.5rem] bg-[linear-gradient(150deg,#eef3ef_0%,#d9e5dc_55%,#b3cbb9_100%)] p-4">
           <div aria-hidden className="pointer-events-none absolute -top-10 right-0 size-40 rounded-full bg-white/45 blur-2xl" />
           <div className="relative flex items-center justify-between">
             <span className="inline-flex items-center gap-1.5 rounded-pill bg-white/70 px-2.5 py-1 text-[0.625rem] font-bold text-ink-700">
@@ -92,7 +92,7 @@ export function PaymentShowcase() {
   return (
     <Section spacing="lg" bleed className="relative">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-10">
-        <div className="relative overflow-hidden rounded-shell bg-[linear-gradient(150deg,#16161a_0%,#0b0b0d_58%,#221f2e_100%)] px-6 py-14 sm:px-12 sm:py-16 lg:px-16">
+        <div className="relative overflow-hidden rounded-shell bg-[linear-gradient(150deg,#1e3d2a_0%,#14291c_58%,#2f5a40_100%)] px-6 py-14 sm:px-12 sm:py-16 lg:px-16">
           {/* halos */}
           <div aria-hidden className="pointer-events-none absolute -top-40 -left-24 size-[26rem] rounded-full bg-lilac-400/25 blur-[110px]" />
           <div aria-hidden className="pointer-events-none absolute -bottom-48 right-0 size-[30rem] rounded-full bg-blush-400/20 blur-[120px]" />
@@ -103,9 +103,9 @@ export function PaymentShowcase() {
               <SectionHeading
                 align="left"
                 onDark
-                eyebrow="Caisséo Pay+"
+                eyebrow="Hopla-pad Pay+"
                 title="Vivez le paiement autrement."
-                description="Le paiement moderne, simple et sécurisé. Acceptez tous types de cartes et encaissez directement à table grâce à la connexion avec la caisse Caisséo. Fini la télécollecte et la perte de temps."
+                description="Le paiement moderne, simple et sécurisé. Acceptez tous types de cartes et encaissez directement à table grâce à la connexion avec la caisse Hopla-pad. Fini la télécollecte et la perte de temps."
               />
 
               <Reveal delay={120} className="mt-8">

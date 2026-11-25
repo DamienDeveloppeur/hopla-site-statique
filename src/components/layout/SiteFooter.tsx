@@ -29,7 +29,7 @@ const columns = [
     ],
   },
   {
-    title: "Caisséo",
+    title: "Hopla-pad",
     links: [
       { label: "Tarifs", href: "/tarifs" },
       { label: "Avis clients", href: "/avis" },
@@ -45,7 +45,7 @@ const socials = ["LinkedIn", "Instagram", "Facebook", "X"];
 
 export function SiteFooter() {
   return (
-    <footer className="relative overflow-hidden bg-ink-900 text-white">
+    <footer className="relative overflow-hidden bg-vert text-white">
       <GlowBlob color="bg-lilac-400/25" size="lg" className="-top-40 -left-32" />
       <GlowBlob color="bg-blush-400/20" size="lg" className="-bottom-48 right-0" />
 
@@ -57,7 +57,7 @@ export function SiteFooter() {
               Prêt à encaisser plus vite&nbsp;?
             </h2>
             <p className="mt-3 text-[0.9375rem] leading-relaxed text-white/60">
-              Un conseiller Caisséo vous rappelle sous 24 h pour construire votre configuration
+              Un conseiller Hopla-pad vous rappelle sous 24 h pour construire votre configuration
               et vous transmettre un devis précis.
             </p>
           </div>

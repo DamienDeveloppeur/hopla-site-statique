@@ -6,11 +6,11 @@ import { GlowBlob } from "@/components/primitives/Decor";
 import { Sparkle } from "@/components/primitives/icons";
 
 const gradients = {
-  blush: "bg-[radial-gradient(120%_120%_at_10%_0%,#fdf2f7_0%,#f7cee3_38%,#e0cdf6_100%)]",
-  lilac: "bg-[radial-gradient(120%_120%_at_15%_0%,#f7f2fd_0%,#e0cdf6_42%,#bcd8f6_100%)]",
-  mint: "bg-[radial-gradient(120%_120%_at_10%_0%,#f2fbfa_0%,#b6e8e0_40%,#dbeafb_100%)]",
-  sand: "bg-[radial-gradient(120%_120%_at_10%_0%,#fdf7ee_0%,#f6dfbb_42%,#f7cee3_100%)]",
-  cloud: "bg-[radial-gradient(120%_120%_at_20%_0%,#ffffff_0%,#f7f2fd_45%,#eef5fd_100%)]",
+  blush: "bg-[radial-gradient(120%_120%_at_10%_0%,#faefe9_0%,#e8bfa9_38%,#d9e5dc_100%)]",
+  lilac: "bg-[radial-gradient(120%_120%_at_15%_0%,#eef3ef_0%,#d9e5dc_42%,#e6dfcf_100%)]",
+  mint: "bg-[radial-gradient(120%_120%_at_10%_0%,#f2fbfa_0%,#b3cbb9_40%,#dbeafb_100%)]",
+  sand: "bg-[radial-gradient(120%_120%_at_10%_0%,#f9f3e8_0%,#f2e4c4_42%,#e8bfa9_100%)]",
+  cloud: "bg-[radial-gradient(120%_120%_at_20%_0%,#f9f3e8_0%,#eef3ef_45%,#f8f4ee_100%)]",
 } as const;
 
 export type PageHeroTone = keyof typeof gradients;

@@ -41,8 +41,8 @@ export function PageCta({
           className={cn(
             "relative overflow-hidden rounded-shell px-6 py-12 sm:px-10 sm:py-14 lg:px-14",
             isInk
-              ? "bg-[linear-gradient(145deg,#16161a_0%,#0b0b0d_58%,#221f2e_100%)] text-white"
-              : "bg-[linear-gradient(140deg,#fbe4f0_0%,#e0cdf6_45%,#b6e8e0_100%)]",
+              ? "bg-[linear-gradient(145deg,#1e3d2a_0%,#14291c_58%,#2f5a40_100%)] text-white"
+              : "bg-[linear-gradient(140deg,#f3ddd1_0%,#d9e5dc_45%,#b3cbb9_100%)]",
           )}
         >
           <GlowBlob

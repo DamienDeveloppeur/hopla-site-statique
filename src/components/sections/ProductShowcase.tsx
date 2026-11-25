@@ -44,7 +44,7 @@ export function ProductShowcase() {
             align="left"
             eyebrow="La caisse enregistreuse"
             title="De la prise de commande à l'encaissement."
-            description="Depuis sa création, Caisséo perfectionne son produit phare : la caisse enregistreuse. Notre mission est simple — faire gagner du temps à vos équipes et faire grandir votre chiffre d'affaires."
+            description="Depuis sa création, Hopla-pad perfectionne son produit phare : la caisse enregistreuse. Notre mission est simple — faire gagner du temps à vos équipes et faire grandir votre chiffre d'affaires."
           />
 
           <Reveal delay={120} className="mt-10 space-y-6">
@@ -69,7 +69,7 @@ export function ProductShowcase() {
         {/* Visuel : plan de salle */}
         <Reveal delay={140} className="relative">
           <div className="relative overflow-hidden rounded-shell bg-white p-4 shadow-lift ring-1 ring-line sm:p-6">
-            <div className="relative overflow-hidden rounded-card bg-[linear-gradient(150deg,#f7f2fd_0%,#e0cdf6_50%,#bcd8f6_100%)] p-5 sm:p-7">
+            <div className="relative overflow-hidden rounded-card bg-[linear-gradient(150deg,#eef3ef_0%,#d9e5dc_50%,#e6dfcf_100%)] p-5 sm:p-7">
               <div aria-hidden className="pointer-events-none absolute -top-20 right-0 size-64 rounded-full bg-white/40 blur-3xl" />
 
               <div className="relative flex items-center justify-between">

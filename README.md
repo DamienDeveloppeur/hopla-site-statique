@@ -1,4 +1,4 @@
-# Caisséo — site promotionnel
+# Hopla-pad — site promotionnel
 
 Site promotionnel pour un logiciel de caisse enregistreuse, construit avec **Next.js 15
 (App Router)**, **TypeScript** et **Tailwind CSS 4**.
@@ -6,8 +6,7 @@ Site promotionnel pour un logiciel de caisse enregistreuse, construit avec **Nex
 Le contenu et l'arborescence éditoriale s'inspirent de [laddition.com/fr](https://www.laddition.com/fr)
 (hero, preuve sociale, produit phare, modules, fonctionnalités, paiement, reporting,
 témoignages, devis, FAQ, appel final), mais **l'identité visuelle est entièrement nouvelle** :
-elle reprend le langage graphique du visuel de référence fourni — dégradés pastel
-rose → lilas → menthe, verre dépoli, halos lumineux, formes très arrondies, boutons pilule
+elle suit désormais `CHARTE-GRAPHIQUE.md` : palette de l'application de caisse (vert bistro, terracotta, sable, crème), verre dépoli, halos lumineux, formes très arrondies, boutons pilule
 noirs avec pastille à chevrons, maquettes produit flottantes.
 
 ## Démarrage
@@ -164,7 +163,7 @@ Conventions :
 | `ProductShowcase` | Produit phare : prise de commande → encaissement, plan de salle |
 | `ModulesShowcase` | Les trois écrans produit, avec sélection interactive |
 | `FeatureGrid` | Six fonctionnalités indispensables |
-| `PaymentShowcase` | Caisséo Pay+ sur fond sombre, terminal reconstitué |
+| `PaymentShowcase` | Hopla-pad Pay+ sur fond sombre, terminal reconstitué |
 | `ReportingShowcase` | Tableau de bord, graphique de CA, bénéfices |
 | `UseCases` | Huit types d'établissements |
 | `Testimonials` | Avis clients + chiffres clés |
@@ -207,7 +206,7 @@ Toutes les pages de la navigation sont réalisées. Restent à brancher :
 
 ## Nom du produit
 
-Le site parle de **Caisséo** (la marque), l'application s'appelle **CashPad** dans son
+Le site parle de **Hopla-pad** (la marque), l'application s'appelle **CashPad** dans son
 pied de page et sur ses écrans. Les maquettes reprennent ce dualisme pour rester fidèles
 au produit réel. Pour aligner les deux, changer `site.name` dans `src/lib/design.ts`
 et le libellé du composant `Logo`.

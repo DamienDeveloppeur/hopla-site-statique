@@ -14,7 +14,7 @@ import { Users, Grid as GridIcon, Receipt, Clock, Check, Sparkle } from "@/compo
 export const metadata: Metadata = {
   title: "Service à table",
   description:
-    "Plan de salle, additions par table, transferts et encaissement à table : Caisséo suit chaque couvert du premier verre à la note.",
+    "Plan de salle, additions par table, transferts et encaissement à table : Hopla-pad suit chaque couvert du premier verre à la note.",
 };
 
 const features: ValueCard[] = [

@@ -44,7 +44,7 @@ export function PricingTable({
               className={cn(
                 "relative flex h-full flex-col rounded-card border p-6 transition-all duration-500 ease-out hover:-translate-y-1.5",
                 plan.featured
-                  ? "border-ink-900 bg-[linear-gradient(160deg,#ffffff_0%,#f7f2fd_60%,#eefaf7_100%)] shadow-lift"
+                  ? "border-ink-900 bg-[linear-gradient(160deg,#f9f3e8_0%,#eef3ef_60%,#eef3ef_100%)] shadow-lift"
                   : "border-line bg-white shadow-card hover:shadow-lift",
               )}
             >
