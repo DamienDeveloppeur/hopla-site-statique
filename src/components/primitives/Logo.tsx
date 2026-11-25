@@ -2,7 +2,7 @@ import { cn } from "@/lib/design";
 import { Sparkle } from "./icons";
 
 /**
- * Logotype Hopla-pad : monogramme vert bistro en forme de tiroir-caisse stylisé,
+ * Logotype Hopla-pad : icône de l'application (caisse sur fond vert bistro),
  * accompagné du nom en graisse display.
  */
 export function Logo({
@@ -16,7 +16,7 @@ export function Logo({
   showWord?: boolean;
   onDark?: boolean;
   size?: "sm" | "md" | "lg";
-  /** `hopla` : variante terracotta du module commande par QR. */
+  /** `hopla` : affiche le nom du module commande par QR. */
   product?: "hoplapad" | "hopla";
 }) {
   const mark = {
@@ -33,29 +33,16 @@ export function Logo({
 
   return (
     <span className={cn("inline-flex items-center gap-2.5", className)}>
-      <span
-        className={cn(
-          "relative grid shrink-0 place-items-center overflow-hidden shadow-soft",
-          product === "hopla" ? "bg-terracotta" : "bg-vert",
-          mark,
-        )}
-      >
-        <span
-          aria-hidden
-          className="absolute inset-x-1 top-0 h-px bg-white/70"
+      <span className={cn("relative block shrink-0 overflow-hidden bg-vert shadow-soft", mark)}>
+        {/* Icône principale de l'application (identique au favicon). */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/logo-icon.png"
+          alt=""
+          width={44}
+          height={44}
+          className="size-full scale-[1.3] object-cover"
         />
-        <svg viewBox="0 0 24 24" className="size-[60%] text-ivoire" role="presentation">
-          <path
-            d="M4.2 6.6h15.6c.9 0 1.6.7 1.6 1.6v2.4c0 .5-.3.9-.7 1.1v5c0 .9-.7 1.6-1.6 1.6H4.9c-.9 0-1.6-.7-1.6-1.6v-5c-.4-.2-.7-.6-.7-1.1V8.2c0-.9.7-1.6 1.6-1.6Z"
-            fill="currentColor"
-            opacity="0.95"
-          />
-          <path
-            d="M5.6 12.3h12.8v1.5H5.6zM8.4 15.2h7.2v1.5H8.4z"
-            fill="#14291c"
-            opacity="0.28"
-          />
-        </svg>
       </span>
 
       {showWord ? (
