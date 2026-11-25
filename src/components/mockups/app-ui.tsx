@@ -64,7 +64,7 @@ export function AppScreen({
             <span
               className={cn(
                 "size-1.5 rounded-full",
-                status === "online" ? "bg-[#27ae60]" : "bg-[#e74c3c]",
+                status === "online" ? "bg-[#27ae60]" : "bg-[#c23030]",
               )}
             />
             {status === "online" ? "En ligne" : "Local"}

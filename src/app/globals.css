@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ============================================================================
-   CAISSEO — DESIGN SYSTEM
+   HOPLA-PAD — DESIGN SYSTEM (voir CHARTE-GRAPHIQUE.md)
    Extrait du visuel de référence : dégradés pastel (rose → lilas → menthe),
    verre dépoli, halos lumineux, formes très arrondies, boutons pilule noirs.
    ========================================================================== */
@@ -11,63 +11,80 @@
   --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
-  /* --- Neutres ---------------------------------------------------------- */
-  --color-canvas: #f4f4f2; /* fond gris chaud du visuel */
-  --color-surface: #ffffff;
-  --color-surface-muted: #fafafa;
+  /* --- Palette de marque Hopla-pad (valeurs de l'app : constants/colors.ts) -
+     Voir CHARTE-GRAPHIQUE.md § 2. `white` est redéfini en crème : tous les
+     `bg-white` / `text-white` du site suivent la charte sans retouche. */
+  --color-white: #f9f3e8;
+  --color-sable: #ede7da;
+  --color-creme: #f9f3e8;
+  --color-ivoire: #f8f4ee;
+  --color-encre: #262218;
+  --color-brun: #6b5f52;
+  --color-sable-clair: #e6dfcf;
+  --color-bordure: #d5cebd;
 
-  --color-ink-900: #0b0b0d; /* titres */
-  --color-ink-700: #2f2f34;
-  --color-ink-500: #6b6b73; /* texte secondaire */
-  --color-ink-400: #8c8c95;
-  --color-ink-300: #b4b4bc;
+  --color-vert: #1e3d2a;
+  --color-vert-clair: #2f5a40;
+  --color-vert-profond: #14291c;
+  --color-terracotta: #c27050;
+  --color-terracotta-fonce: #9a4f31;
+  --color-succes-fonce: #1b7a43;
 
-  --color-line: rgba(11, 11, 13, 0.07);
-  --color-line-strong: rgba(11, 11, 13, 0.12);
+  --color-canvas: #ede7da; /* fond de page = sable */
+  --color-surface: #f9f3e8; /* cartes = crème */
+  --color-surface-muted: #f8f4ee;
 
-  /* --- Accents pastel (pastilles, halos, tuiles) ------------------------ */
-  --color-blush-50: #fdf2f7;
-  --color-blush-100: #fbe4f0;
-  --color-blush-200: #f7cee3;
-  --color-blush-300: #f0b0d3;
-  --color-blush-400: #e58cbe;
+  --color-ink-900: #262218; /* titres = encre */
+  --color-ink-700: #3a352a;
+  --color-ink-500: #6b5f52; /* texte secondaire = brun */
+  --color-ink-400: #857a6c;
+  --color-ink-300: #b3a999;
 
-  --color-lilac-50: #f7f2fd;
-  --color-lilac-100: #efe4fa;
-  --color-lilac-200: #e0cdf6;
-  --color-lilac-300: #c9a9ee;
-  --color-lilac-400: #ab7fe4;
+  --color-line: rgba(38, 34, 24, 0.08);
+  --color-line-strong: rgba(38, 34, 24, 0.14);
 
-  --color-mint-50: #eefaf7;
-  --color-mint-100: #d9f3ee;
-  --color-mint-200: #b6e8e0;
-  --color-mint-300: #89d8cd;
-  --color-mint-400: #5cc2b5;
+  /* --- Teintes dérivées. Les noms historiques (blush, lilac, mint,
+     sky-soft, sand) sont conservés pour ne pas toucher aux composants :
+     blush = terracotta · lilac = vert · mint = sauge · sky-soft = sable ·
+     sand = ocre. ---------------------------------------------------------- */
+  --color-blush-50: #faefe9;
+  --color-blush-100: #f3ddd1;
+  --color-blush-200: #e8bfa9;
+  --color-blush-300: #d79a7c;
+  --color-blush-400: #c27050;
 
-  --color-sky-soft-50: #eef5fd;
-  --color-sky-soft-100: #dbeafb;
-  --color-sky-soft-200: #bcd8f6;
-  --color-sky-soft-300: #92bdee;
+  --color-lilac-50: #eef3ef;
+  --color-lilac-100: #d9e5dc;
+  --color-lilac-200: #b3cbb9;
+  --color-lilac-300: #7fa58c;
+  --color-lilac-400: #2f5a40;
 
-  --color-sand-50: #fdf7ee;
-  --color-sand-100: #fbefdc;
-  --color-sand-200: #f6dfbb;
-  --color-sand-300: #edc78d;
+  --color-mint-50: #f3f6ee;
+  --color-mint-100: #e4ecd9;
+  --color-mint-200: #c9d8b6;
+  --color-mint-300: #a3bd86;
+  --color-mint-400: #6f9450;
 
-  /* --- Palette de l'application (POS) -----------------------------------
-     Valeurs exactes de `constants/colors.ts` et `lib/pos/themes.ts` du
-     produit front-cash-register. Ces tokens servent UNIQUEMENT aux maquettes
-     d'interface de l'app (composants/mockups/app-ui.tsx) : le site garde sa
-     propre palette pastel. */
-  --color-pos-sable: #ede7da; /* fond général des écrans */
-  --color-pos-creme: #f9f3e8; /* fond des cartes */
-  --color-pos-ivoire: #f8f4ee; /* texte sur fonds sombres */
-  --color-pos-vert: #1e3d2a; /* vert bistro — couleur principale */
+  --color-sky-soft-50: #f4f0e8;
+  --color-sky-soft-100: #e6dfcf;
+  --color-sky-soft-200: #d5cebd;
+  --color-sky-soft-300: #b7ad98;
+
+  --color-sand-50: #fbf6e8;
+  --color-sand-100: #f2e4c4;
+  --color-sand-200: #e6cf9c;
+  --color-sand-300: #d9b877;
+
+  /* --- Palette de l'application (POS), pour les maquettes d'interface ---- */
+  --color-pos-sable: #ede7da;
+  --color-pos-creme: #f9f3e8;
+  --color-pos-ivoire: #f8f4ee;
+  --color-pos-vert: #1e3d2a;
   --color-pos-vert-clair: #2f5a40;
-  --color-pos-terracotta: #c27050; /* accent, prix */
-  --color-pos-encre: #262218; /* texte principal */
+  --color-pos-terracotta: #c27050;
+  --color-pos-encre: #262218;
   --color-pos-sable-clair: #e6dfcf;
-  --color-pos-brun: #6b5f52; /* texte secondaire */
+  --color-pos-brun: #6b5f52;
   --color-pos-bordure: #d5cebd;
   --color-pos-rouge: #c23030;
   --color-pos-succes: #27ae60;
@@ -80,10 +97,10 @@
   --radius-frame: 3.25rem; /* 52px */
 
   /* --- Ombres douces ---------------------------------------------------- */
-  --shadow-soft: 0 1px 2px rgba(11, 11, 13, 0.04), 0 8px 24px -12px rgba(11, 11, 13, 0.12);
-  --shadow-card: 0 2px 4px rgba(11, 11, 13, 0.03), 0 24px 48px -24px rgba(11, 11, 13, 0.16);
-  --shadow-lift: 0 4px 8px rgba(11, 11, 13, 0.04), 0 40px 80px -32px rgba(11, 11, 13, 0.22);
-  --shadow-pill: 0 12px 32px -12px rgba(11, 11, 13, 0.45);
+  --shadow-soft: 0 1px 2px rgba(38, 34, 24, 0.05), 0 8px 24px -12px rgba(38, 34, 24, 0.14);
+  --shadow-card: 0 2px 4px rgba(38, 34, 24, 0.04), 0 24px 48px -24px rgba(38, 34, 24, 0.18);
+  --shadow-lift: 0 4px 8px rgba(38, 34, 24, 0.05), 0 40px 80px -32px rgba(38, 34, 24, 0.24);
+  --shadow-pill: 0 12px 32px -12px rgba(30, 61, 42, 0.55);
 
   /* --- Animations ------------------------------------------------------- */
   --animate-marquee: marquee 38s linear infinite;
@@ -188,12 +205,12 @@
   }
 
   ::selection {
-    background: var(--color-lilac-200);
+    background: var(--color-blush-200);
     color: var(--color-ink-900);
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-lilac-400);
+    outline: 2px solid var(--color-terracotta);
     outline-offset: 3px;
     border-radius: 4px;
   }
@@ -217,9 +234,8 @@
 @utility text-gradient-brand {
   background-image: linear-gradient(
     100deg,
-    var(--color-blush-400) 0%,
-    var(--color-lilac-400) 45%,
-    var(--color-mint-400) 100%
+    var(--color-terracotta) 0%,
+    var(--color-vert-clair) 100%
   );
   background-clip: text;
   color: transparent;
@@ -227,20 +243,20 @@
 
 /* Verre dépoli : la brique de base des cartes du visuel */
 @utility glass {
-  background-color: color-mix(in srgb, white 72%, transparent);
+  background-color: color-mix(in srgb, var(--color-creme) 72%, transparent);
   backdrop-filter: blur(20px) saturate(150%);
   -webkit-backdrop-filter: blur(20px) saturate(150%);
-  border: 1px solid color-mix(in srgb, white 60%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-ivoire) 60%, transparent);
   box-shadow:
     inset 0 1px 0 0 rgba(255, 255, 255, 0.75),
     var(--shadow-card);
 }
 
 @utility glass-strong {
-  background-color: color-mix(in srgb, white 88%, transparent);
+  background-color: color-mix(in srgb, var(--color-creme) 88%, transparent);
   backdrop-filter: blur(28px) saturate(160%);
   -webkit-backdrop-filter: blur(28px) saturate(160%);
-  border: 1px solid color-mix(in srgb, white 70%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-ivoire) 70%, transparent);
   box-shadow:
     inset 0 1px 0 0 rgba(255, 255, 255, 0.9),
     var(--shadow-lift);

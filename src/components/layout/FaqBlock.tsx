@@ -75,7 +75,7 @@ export function FaqBlock({
                     <span
                       className={cn(
                         "grid size-8 shrink-0 place-items-center rounded-pill transition-all duration-300",
-                        isOpen ? "rotate-45 bg-ink-900 text-white" : "bg-ink-900/5 text-ink-500",
+                        isOpen ? "rotate-45 bg-vert text-white" : "bg-ink-900/5 text-ink-500",
                       )}
                     >
                       <Plus className="size-4" />

@@ -2,7 +2,7 @@ import { cn } from "@/lib/design";
 import { Sparkle } from "./icons";
 
 /**
- * Logotype Caisséo : monogramme dégradé en forme de tiroir-caisse stylisé,
+ * Logotype Hopla-pad : monogramme vert bistro en forme de tiroir-caisse stylisé,
  * accompagné du nom en graisse display.
  */
 export function Logo({
@@ -10,11 +10,14 @@ export function Logo({
   showWord = true,
   onDark = false,
   size = "md",
+  product = "hoplapad",
 }: {
   className?: string;
   showWord?: boolean;
   onDark?: boolean;
   size?: "sm" | "md" | "lg";
+  /** `hopla` : variante terracotta du module commande par QR. */
+  product?: "hoplapad" | "hopla";
 }) {
   const mark = {
     sm: "size-8 rounded-[0.625rem]",
@@ -33,7 +36,7 @@ export function Logo({
       <span
         className={cn(
           "relative grid shrink-0 place-items-center overflow-hidden shadow-soft",
-          "bg-[linear-gradient(135deg,#e58cbe_0%,#ab7fe4_52%,#5cc2b5_100%)]",
+          product === "hopla" ? "bg-terracotta" : "bg-vert",
           mark,
         )}
       >
@@ -41,7 +44,7 @@ export function Logo({
           aria-hidden
           className="absolute inset-x-1 top-0 h-px bg-white/70"
         />
-        <svg viewBox="0 0 24 24" className="size-[60%] text-white" role="presentation">
+        <svg viewBox="0 0 24 24" className="size-[60%] text-ivoire" role="presentation">
           <path
             d="M4.2 6.6h15.6c.9 0 1.6.7 1.6 1.6v2.4c0 .5-.3.9-.7 1.1v5c0 .9-.7 1.6-1.6 1.6H4.9c-.9 0-1.6-.7-1.6-1.6v-5c-.4-.2-.7-.6-.7-1.1V8.2c0-.9.7-1.6 1.6-1.6Z"
             fill="currentColor"
@@ -49,7 +52,7 @@ export function Logo({
           />
           <path
             d="M5.6 12.3h12.8v1.5H5.6zM8.4 15.2h7.2v1.5H8.4z"
-            fill="#0b0b0d"
+            fill="#14291c"
             opacity="0.28"
           />
         </svg>
@@ -60,10 +63,10 @@ export function Logo({
           className={cn(
             "font-display font-extrabold tracking-[-0.03em]",
             word,
-            onDark ? "text-white" : "text-ink-900",
+            onDark ? "text-ivoire" : "text-ink-900",
           )}
         >
-          Caisséo
+          {product === "hopla" ? "Hopla" : "Hopla-pad"}
         </span>
       ) : null}
     </span>
@@ -86,7 +89,7 @@ export function AnnouncementPill({
         className,
       )}
     >
-      <span className="grid size-6 place-items-center rounded-pill bg-[linear-gradient(135deg,#f7cee3,#e0cdf6)] text-lilac-400">
+      <span className="grid size-6 place-items-center rounded-pill bg-[linear-gradient(135deg,#e8bfa9,#d9e5dc)] text-lilac-400">
         <Sparkle className="size-3.5" />
       </span>
       {children}

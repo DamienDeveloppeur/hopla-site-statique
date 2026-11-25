@@ -12,7 +12,7 @@ export type NavItem = NavLink & {
 
 /**
  * Navigation principale, calquée sur le menu réel de l'application
- * (Caisse, Service à table, Administration, Stocks, Bilan & Export,
+ * (Caisse, Hopla, Fidélité, Marketing, Service à table, Administration, Stocks, Bilan & Export,
  * Statistiques, Conformité art. 88 CGI, Paiement, Terminal SumUp).
  */
 export const mainNav: NavItem[] = [
@@ -49,6 +49,43 @@ export const mainNav: NavItem[] = [
         label: "Le bilan",
         href: "/bilan",
         description: "Bilan, exports CSV, statistiques",
+      },
+    ],
+  },
+  {
+    label: "Hopla",
+    href: "/hopla",
+    children: [
+      {
+        label: "Commande et paiement par QR",
+        href: "/hopla",
+        description: "Vos clients commandent et paient depuis leur téléphone",
+      },
+      {
+        label: "Service à table",
+        href: "/service-a-table",
+        description: "Le plan de salle côté équipe",
+      },
+    ],
+  },
+  {
+    label: "Fidélité",
+    href: "/fidelite",
+    children: [
+      {
+        label: "Carte de fidélité",
+        href: "/fidelite",
+        description: "Points ou tampons, récompenses, statuts, parrainage",
+      },
+      {
+        label: "Marketing client",
+        href: "/marketing",
+        description: "Campagnes SMS et e-mail, relances, avis Google",
+      },
+      {
+        label: "Statistiques et études",
+        href: "/marketing/statistiques",
+        description: "Segments, cohortes, carte de chaleur",
       },
     ],
   },
@@ -109,6 +146,10 @@ export const footerProductLinks: NavLink[] = [
   { label: "Catalogue & menus", href: "/catalogue" },
   { label: "Stocks", href: "/fonctionnalites/stocks" },
   { label: "Le bilan", href: "/bilan" },
+  { label: "Hopla : commande par QR", href: "/hopla" },
+  { label: "Carte de fidélité", href: "/fidelite" },
+  { label: "Marketing client", href: "/marketing" },
+  { label: "Statistiques de fidélité", href: "/marketing/statistiques" },
   { label: "Toutes les fonctionnalités", href: "/fonctionnalites" },
 ];
 

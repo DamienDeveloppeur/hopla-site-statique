@@ -9,7 +9,7 @@ const features = [
   {
     icon: Card,
     tone: "sky" as const,
-    title: "Caisséo Pay+",
+    title: "Hopla-pad Pay+",
     description:
       "Un terminal moderne, rapide et connecté à votre caisse. Encaissement à table, sans télécollecte ni perte de temps.",
     gradient: "from-sky-soft-50 to-sky-soft-100",

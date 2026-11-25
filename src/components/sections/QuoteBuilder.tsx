@@ -39,7 +39,7 @@ const items: Item[] = [
   },
   {
     id: "tpe",
-    label: "Caisséo Pay+",
+    label: "Hopla-pad Pay+",
     description: "Terminal de paiement connecté à votre caisse.",
     emoji: "💳",
     price: 18,
@@ -93,7 +93,7 @@ export function QuoteBuilder() {
         <div className="relative overflow-hidden rounded-shell border border-line bg-white p-6 shadow-lift sm:p-10 lg:p-12">
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-[linear-gradient(160deg,#fdf2f7_0%,#f7f2fd_50%,#eefaf7_100%)] opacity-80"
+            className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-[linear-gradient(160deg,#faefe9_0%,#eef3ef_50%,#eef3ef_100%)] opacity-80"
           />
           <div aria-hidden className="pointer-events-none absolute -top-24 right-10 size-72 rounded-full bg-white/60 blur-3xl" />
 

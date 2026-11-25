@@ -57,8 +57,8 @@ export function StepsBlock({
                     "relative z-10 grid size-[2.8rem] shrink-0 place-items-center rounded-tile",
                     "font-display text-[0.9375rem] font-extrabold",
                     i === 0
-                      ? "bg-ink-900 text-white"
-                      : "bg-[linear-gradient(135deg,#fbe4f0,#e0cdf6)] text-ink-900",
+                      ? "bg-vert text-white"
+                      : "bg-[linear-gradient(135deg,#f3ddd1,#d9e5dc)] text-ink-900",
                   )}
                 >
                   {String(i + 1).padStart(2, "0")}

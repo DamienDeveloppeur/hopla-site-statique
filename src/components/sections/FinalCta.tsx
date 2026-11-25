@@ -34,7 +34,7 @@ export function FinalCta() {
   return (
     <Section spacing="lg" bleed className="relative">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-10">
-        <div className="relative overflow-hidden rounded-shell bg-[linear-gradient(140deg,#fbe4f0_0%,#e0cdf6_45%,#b6e8e0_100%)] px-6 py-14 sm:px-12 sm:py-16 lg:px-16 lg:py-20">
+        <div className="relative overflow-hidden rounded-shell bg-[linear-gradient(140deg,#f3ddd1_0%,#d9e5dc_45%,#b3cbb9_100%)] px-6 py-14 sm:px-12 sm:py-16 lg:px-16 lg:py-20">
           {/* halos */}
           <div aria-hidden className="pointer-events-none absolute -top-32 left-1/4 size-[24rem] rounded-full bg-white/55 blur-[100px]" />
           <div aria-hidden className="pointer-events-none absolute -bottom-40 right-0 size-[26rem] rounded-full bg-white/40 blur-[110px]" />
@@ -55,7 +55,7 @@ export function FinalCta() {
               </h2>
 
               <p className="mt-5 max-w-[52ch] text-[0.9375rem] leading-relaxed text-ink-700/80 sm:text-[1.0625rem]">
-                Avec Caisséo, profitez d'une suite logicielle complète, personnalisable et
+                Avec Hopla-pad, profitez d'une suite logicielle complète, personnalisable et
                 intuitive. 100&nbsp;% CHR, 100&nbsp;% digitale : optez pour une expérience 360°,
                 de la prise de commande au pilotage de votre établissement.
               </p>
@@ -101,7 +101,7 @@ export function FinalCta() {
                         className={cn(
                           "w-full rounded-t-[0.5rem] rounded-b-[0.125rem] transition-all duration-700 ease-out",
                           i === 5
-                            ? "bg-[linear-gradient(180deg,#ab7fe4,#e58cbe)]"
+                            ? "bg-[linear-gradient(180deg,#2f5a40,#c27050)]"
                             : "bg-ink-900/12",
                         )}
                       />

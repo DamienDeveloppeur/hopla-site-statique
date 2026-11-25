@@ -38,12 +38,12 @@ export function ReportingShowcase() {
           <div className="relative overflow-hidden rounded-shell bg-white p-4 shadow-lift ring-1 ring-line sm:p-6">
             <div className="flex items-center justify-between px-1 pb-4">
               <div className="flex items-center gap-2.5">
-                <span className="grid size-8 place-items-center rounded-[0.625rem] bg-[linear-gradient(135deg,#e58cbe,#ab7fe4)] text-white">
+                <span className="grid size-8 place-items-center rounded-[0.625rem] bg-[linear-gradient(135deg,#c27050,#2f5a40)] text-white">
                   <Sparkle className="size-4" />
                 </span>
                 <div>
                   <p className="font-display text-[0.875rem] font-bold text-ink-900">
-                    Caisséo Reporting
+                    Hopla-pad Reporting
                   </p>
                   <p className="text-[0.6875rem] text-ink-400">Le Bistrot du Port · Service du soir</p>
                 </div>
@@ -89,9 +89,9 @@ export function ReportingShowcase() {
         <div className="order-1 lg:order-2">
           <SectionHeading
             align="left"
-            eyebrow="Caisséo Reporting"
+            eyebrow="Hopla-pad Reporting"
             title="Pilotez votre établissement comme un chef."
-            description="Analysez l'ensemble de votre activité, depuis un ordinateur ou un smartphone. Prenez des décisions stratégiques et pertinentes — le reporting est inclus dans la solution Caisséo."
+            description="Analysez l'ensemble de votre activité, depuis un ordinateur ou un smartphone. Prenez des décisions stratégiques et pertinentes — le reporting est inclus dans la solution Hopla-pad."
             size="lg"
           />
 

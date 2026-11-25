@@ -100,7 +100,7 @@ export function ProgressBar({
       <span
         style={{ width: `${Math.min(100, Math.max(0, value))}%` }}
         className={cn(
-          "block h-full rounded-pill bg-[linear-gradient(90deg,#e58cbe,#ab7fe4)]",
+          "block h-full rounded-pill bg-[linear-gradient(90deg,#c27050,#2f5a40)]",
           barClassName,
         )}
       />

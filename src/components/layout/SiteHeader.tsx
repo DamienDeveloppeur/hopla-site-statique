@@ -41,11 +41,11 @@ export function SiteHeader() {
   return (
     <header className="fixed inset-x-0 top-0 z-50">
       {/* Bandeau d'annonce */}
-      <div className="hidden bg-ink-900 text-white lg:block">
+      <div className="hidden bg-vert text-white lg:block">
         <Container size="wide" className="flex h-9 items-center justify-between text-[0.75rem]">
           <p className="flex items-center gap-2">
             <span className="inline-block size-1.5 rounded-pill bg-mint-300" />
-            Nouveau : encaissez directement à table avec Caisséo Pay+
+            Nouveau : encaissez directement à table avec Hopla-pad Pay+
           </p>
           <div className="flex items-center gap-5">
             <a href={site.phoneHref} className="inline-flex items-center gap-1.5 transition-opacity hover:opacity-75">
@@ -82,7 +82,7 @@ export function SiteHeader() {
                   <a
                     key={item.label}
                     href={item.href}
-                    className="rounded-pill px-3.5 py-2 text-[0.875rem] font-semibold text-ink-700 transition-colors hover:bg-ink-900/5 hover:text-ink-900"
+                    className="rounded-pill px-3 py-2 text-[0.875rem] font-semibold whitespace-nowrap text-ink-700 transition-colors hover:bg-ink-900/5 hover:text-ink-900"
                   >
                     {item.label}
                   </a>
@@ -102,7 +102,7 @@ export function SiteHeader() {
                     aria-haspopup="true"
                     onClick={() => setOpenMenu(isOpen ? null : item.label)}
                     className={cn(
-                      "inline-flex items-center gap-1.5 rounded-pill px-3.5 py-2 text-[0.875rem] font-semibold transition-colors",
+                      "inline-flex items-center gap-1.5 rounded-pill px-3 py-2 text-[0.875rem] font-semibold whitespace-nowrap transition-colors",
                       isOpen ? "bg-ink-900/5 text-ink-900" : "text-ink-700 hover:text-ink-900",
                     )}
                   >

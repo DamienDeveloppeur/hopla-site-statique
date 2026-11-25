@@ -69,7 +69,7 @@ export function UseCases() {
       <SectionHeading
         eyebrow="Mon établissement"
         title="Pensée pour chaque type de commerce."
-        description="Caisséo a développé des fonctions spécifiques pour s'adapter à tous les métiers de la restauration et du commerce de proximité."
+        description="Hopla-pad a développé des fonctions spécifiques pour s'adapter à tous les métiers de la restauration et du commerce de proximité."
         size="lg"
       />
 

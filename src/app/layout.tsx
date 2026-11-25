@@ -29,13 +29,13 @@ const jakarta = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.caisseo.fr"),
+  metadataBase: new URL("https://www.hoplapad.fr"),
   title: {
-    default: "Caisséo — La caisse enregistreuse qui encaisse aussi vite que vous servez",
-    template: "%s | Caisséo",
+    default: "Hopla-pad — La caisse enregistreuse qui encaisse aussi vite que vous servez",
+    template: "%s | Hopla-pad",
   },
   description:
-    "Caisséo est la suite logicielle complète pour restaurants, bars et commerces : prise de commande, encaissement, paiement à table, stocks, comptabilité et pilotage en temps réel. 100 % CHR, 100 % digitale.",
+    "Hopla-pad est la suite logicielle complète pour restaurants, bars et commerces : prise de commande, encaissement, paiement à table, stocks, comptabilité et pilotage en temps réel. 100 % CHR, 100 % digitale.",
   keywords: [
     "caisse enregistreuse",
     "logiciel de caisse",
@@ -48,8 +48,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    siteName: "Caisséo",
-    title: "Caisséo — La caisse enregistreuse qui encaisse aussi vite que vous servez",
+    siteName: "Hopla-pad",
+    title: "Hopla-pad — La caisse enregistreuse qui encaisse aussi vite que vous servez",
     description:
       "Une suite logicielle complète, personnalisable et intuitive pour piloter votre établissement de la prise de commande à l'encaissement.",
   },
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f4f4f2",
+  themeColor: "#ede7da",
   colorScheme: "light",
 };
 
@@ -70,12 +70,12 @@ export default function RootLayout({
         {/* Teinte d'ambiance globale, très discrète, rappelant le visuel */}
         <div
           aria-hidden
-          className="pointer-events-none fixed inset-0 -z-50 bg-[radial-gradient(120%_80%_at_50%_-10%,#fdf2f7_0%,transparent_55%),radial-gradient(90%_60%_at_100%_10%,#f7f2fd_0%,transparent_50%),radial-gradient(90%_70%_at_0%_20%,#eefaf7_0%,transparent_50%)]"
+          className="pointer-events-none fixed inset-0 -z-50 bg-[radial-gradient(120%_80%_at_50%_-10%,#faefe9_0%,transparent_55%),radial-gradient(90%_60%_at_100%_10%,#eef3ef_0%,transparent_50%),radial-gradient(90%_70%_at_0%_20%,#eef3ef_0%,transparent_50%)]"
         />
         <div aria-hidden className="grain-layer pointer-events-none fixed inset-0 -z-40" />
         <a
           href="#contenu"
-          className="sr-only rounded-pill bg-ink-900 px-4 py-2 text-sm font-semibold text-white focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100]"
+          className="sr-only rounded-pill bg-vert px-4 py-2 text-sm font-semibold text-white focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100]"
         >
           Aller au contenu
         </a>

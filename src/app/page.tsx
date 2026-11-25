@@ -3,6 +3,7 @@ import { HeroSection } from "@/components/sections/HeroSection";
 import { LogoMarquee } from "@/components/sections/LogoMarquee";
 import { ProductShowcase } from "@/components/sections/ProductShowcase";
 import { ModulesShowcase } from "@/components/sections/ModulesShowcase";
+import { LoyaltyTeaser } from "@/components/sections/LoyaltyTeaser";
 import { FeatureGrid } from "@/components/sections/FeatureGrid";
 import { PaymentShowcase } from "@/components/sections/PaymentShowcase";
 import { ReportingShowcase } from "@/components/sections/ReportingShowcase";
@@ -23,6 +24,7 @@ export default function HomePage() {
       <LogoMarquee />
       <ProductShowcase />
       <ModulesShowcase />
+      <LoyaltyTeaser />
       <FeatureGrid />
       <PaymentShowcase />
       <ReportingShowcase />

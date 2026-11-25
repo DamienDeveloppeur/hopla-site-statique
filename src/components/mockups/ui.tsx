@@ -4,7 +4,7 @@ import { ProgressBar } from "./parts";
 
 /* ============================================================================
    UI DU PRODUIT
-   Reconstitutions fidèles des écrans de Caisséo, réutilisées dans le hero
+   Reconstitutions fidèles des écrans de Hopla-pad, réutilisées dans le hero
    et dans les sections. 100 % JSX : aucun asset externe nécessaire.
    ========================================================================== */
 
@@ -26,7 +26,7 @@ export function OrderTicket({
     <div className={cn("w-full", className)}>
       <div className="flex items-center justify-between border-b border-line px-4 py-3">
         <div className="flex items-center gap-2">
-          <span className="grid size-6 place-items-center rounded-md bg-ink-900 text-[0.625rem] font-bold text-white">
+          <span className="grid size-6 place-items-center rounded-md bg-vert text-[0.625rem] font-bold text-white">
             T4
           </span>
           <span className="text-[0.8125rem] font-bold text-ink-900">Table 4</span>
@@ -186,7 +186,7 @@ export function RevenueChart({
           className={cn(
             "flex-1 rounded-t-[0.375rem] rounded-b-[0.125rem]",
             i === values.length - 2
-              ? "bg-[linear-gradient(180deg,#ab7fe4,#e58cbe)]"
+              ? "bg-[linear-gradient(180deg,#2f5a40,#c27050)]"
               : "bg-lilac-100",
           )}
         />

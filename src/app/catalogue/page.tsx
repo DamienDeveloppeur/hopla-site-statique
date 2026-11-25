@@ -277,7 +277,7 @@ export default function CataloguePage() {
         items={[
           {
             q: "Combien de produits puis-je créer ?",
-            a: "Autant que votre carte en compte. Caisséo est livré avec 26 produits de démonstration répartis en cinq catégories, que vous remplacez par votre carte réelle.",
+            a: "Autant que votre carte en compte. Hopla-pad est livré avec 26 produits de démonstration répartis en cinq catégories, que vous remplacez par votre carte réelle.",
           },
           {
             q: "Les prix incluent-ils la TVA ?",

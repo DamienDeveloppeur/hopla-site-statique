@@ -24,7 +24,7 @@ const testimonials = [
   },
   {
     quote:
-      "Nous installons petit à petit les modules Caisséo : le click & collect compatible avec les plateformes de livraison a été un vrai déclencheur.",
+      "Nous installons petit à petit les modules Hopla-pad : le click & collect compatible avec les plateformes de livraison a été un vrai déclencheur.",
     name: "Jérôme & Jean-Baptiste",
     venue: "Bistro Régent",
     initials: "JR",
@@ -52,7 +52,7 @@ export function Testimonials() {
     <Section spacing="lg" className="relative">
       <SectionHeading
         eyebrow="Ils nous rendent fiers"
-        title="Plus de 12 000 restaurateurs font confiance à Caisséo."
+        title="Plus de 12 000 restaurateurs font confiance à Hopla-pad."
         description="Des brasseries indépendantes aux groupes multi-sites, la même caisse accompagne des services très différents."
         size="lg"
       />
@@ -69,7 +69,7 @@ export function Testimonials() {
                 "group flex h-full flex-col justify-between rounded-card border border-line p-6 shadow-card",
                 "transition-all duration-500 ease-out hover:-translate-y-1.5 hover:shadow-lift",
                 t.featured
-                  ? "bg-[linear-gradient(150deg,#fdf2f7_0%,#f7f2fd_55%,#eefaf7_100%)] lg:p-8"
+                  ? "bg-[linear-gradient(150deg,#faefe9_0%,#eef3ef_55%,#eef3ef_100%)] lg:p-8"
                   : "bg-white",
               )}
             >

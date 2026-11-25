@@ -28,8 +28,8 @@ const sizes: Record<Size, string> = {
 };
 
 const variants: Record<Variant, string> = {
-  primary: "bg-ink-900 text-white shadow-pill hover:bg-ink-700 hover:shadow-lift",
-  dark: "bg-ink-900 text-white shadow-soft hover:bg-ink-700",
+  primary: "bg-vert text-white shadow-pill hover:bg-vert-clair hover:shadow-lift",
+  dark: "bg-vert text-white shadow-soft hover:bg-vert-clair",
   outline:
     "border border-line-strong bg-white/70 text-ink-900 backdrop-blur-md hover:border-ink-900/25 hover:bg-white",
   ghost: "text-ink-700 hover:bg-ink-900/5 hover:text-ink-900",
@@ -37,8 +37,8 @@ const variants: Record<Variant, string> = {
 };
 
 /**
- * Bouton d'action. Reprend la signature du visuel : pilule sombre,
- * pastille arrondie à droite et dégradé pastel en arrière-plan.
+ * Bouton d'action. Reprend la signature du visuel : pilule verte
+ * avec pastille à chevrons intégrée à droite.
  */
 export function Button({
   children,
@@ -58,21 +58,19 @@ export function Button({
     return (
       <span
         className={cn(
-          "group/grad inline-flex items-center gap-3 rounded-pill p-1.5 pl-1.5",
-          "bg-[linear-gradient(100deg,#f7cee3_0%,#e0cdf6_46%,#bcd8f6_100%)]",
-          "shadow-[0_18px_44px_-18px_rgba(171,127,228,0.55)]",
-          "transition-transform duration-500 ease-out hover:-translate-y-0.5",
+          "group/grad inline-flex items-center gap-1 rounded-pill bg-vert p-1.5 pl-0",
+          "shadow-pill transition-all duration-500 ease-out hover:-translate-y-0.5 hover:bg-vert-clair",
           className,
         )}
       >
-        <CTA href={href} variant="primary" size={size} className="flex-1" {...rest}>
+        <CTA href={href} variant="primary" size={size} className="flex-1 bg-transparent! shadow-none! hover:bg-transparent! hover:shadow-none!" {...rest}>
           {icon}
           {children}
         </CTA>
         <span
           aria-hidden
           className={cn(
-            "mr-0.5 grid shrink-0 place-items-center rounded-pill border border-white/25 bg-ink-900 text-white",
+            "grid shrink-0 place-items-center rounded-pill bg-ivoire/15 text-ivoire",
             "transition-transform duration-500 ease-out group-hover/grad:translate-x-0.5",
             chipSize,
           )}

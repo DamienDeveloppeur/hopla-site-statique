@@ -38,7 +38,7 @@ export function HeroSection() {
         {/* En-tête */}
         <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
           <Reveal>
-            <AnnouncementPill>Caisséo Pay+ : le paiement à table est disponible</AnnouncementPill>
+            <AnnouncementPill>Hopla-pad Pay+ : le paiement à table est disponible</AnnouncementPill>
           </Reveal>
 
           <Reveal delay={80}>
@@ -85,7 +85,7 @@ export function HeroSection() {
           <div className="relative mx-auto max-w-[1040px]">
             {/* Cadre principal : l'écran de caisse */}
             <div className="relative overflow-hidden rounded-frame bg-white shadow-lift ring-1 ring-line">
-              <div className="relative h-[15rem] overflow-hidden bg-[linear-gradient(135deg,#fbe4f0_0%,#e0cdf6_48%,#b6e8e0_100%)] sm:h-[19rem] lg:h-[21rem]">
+              <div className="relative h-[15rem] overflow-hidden bg-[linear-gradient(135deg,#f3ddd1_0%,#d9e5dc_48%,#b3cbb9_100%)] sm:h-[19rem] lg:h-[21rem]">
                 {/* halos internes */}
                 <div aria-hidden className="pointer-events-none absolute -top-24 left-1/4 size-72 rounded-full bg-white/45 blur-3xl" />
                 <div aria-hidden className="pointer-events-none absolute -bottom-32 right-8 size-72 rounded-full bg-white/35 blur-3xl" />
